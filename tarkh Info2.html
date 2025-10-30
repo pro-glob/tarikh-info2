@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنفوجرافيك: ملخص تاريخ الكنيسة (كامل)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* أيقونة بسيطة للبابا (صليب) */
+        .pope-icon::before {
+            content: '✝';
+            font-size: 1.5rem;
+            line-height: 1;
+            color: #c09a6b; /* لون ذهبي */
+        }
+        /* أيقونة بسيطة للمجمع (كتاب) */
+        .council-icon::before {
+            content: '📜';
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+         /* أيقونة بسيطة للبدعة (تحذير) */
+        .heresy-icon::before {
+            content: '⚠️';
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 antialiased">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-6xl">
+        
+        <!-- العنوان الرئيسي -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-blue-800 dark:text-blue-300 mb-4">ملخص تاريخ الكنيسة (تفصيلي)</h1>
+            <p class="text-lg md:text-xl text-gray-700 dark:text-gray-300 max-w-3xl mx-auto">
+                تسلسل زمني مفصل لأهم الأحداث والمجامع والانقسامات بناءً على الملف المرفق.
+            </p>
+        </header>
+
+        <!-- الخط الزمني الرئيسي -->
+        <div class="relative">
+            <!-- الخط العمودي للتايم لاين -->
+            <div class="absolute left-1/2 -translate-x-1/2 w-1.5 bg-gray-300 dark:bg-gray-700 h-full rounded-full hidden md:block z-0"></div>
+
+            <!-- === القسم الأول: عصر البابا كيرلس === -->
+            <div class="mb-16 relative">
+                <!-- الخط الملون للقسم -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-1.5 bg-green-600 h-full rounded-full hidden md:block z-10"></div>
+
+                <h2 class="text-3xl font-bold text-center mb-8 text-green-700 dark:text-green-400">✝️ عصر البابا كيرلس عمود الدين</h2>
+                
+                <!-- 1. البابا كيرلس (البابا 24) -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-green-600 dark:border-green-500">
+                            <span class="pope-icon absolute -right-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-green-700 dark:text-green-400 mb-3">البابا كيرلس عمود الدين (البابا 24)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>والدته هي أخت البابا ثيؤفيلس (23).</li>
+                                <li>تتلمذ على يد العلامة ديديموس الضرير.</li>
+                                <li>رُسم بطريركاً في 17 أكتوبر 412 م.</li>
+                                <li>أبرع من كتبوا في اللاهوت بدقة وعمق.</li>
+                                <li>**أشهر كتاباته (باليونانية):** تفسير أسفار موسى، إشعياء والمزامير، إنجيل يوحنا، رسائل ضد النسطورية، الرسائل الفصحية.</li>
+                                <li>من أثمن ما قدمه: صياغة ترتيب القداس الإلهي المرقسي.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-green-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center pope-icon text-white"></div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 2. بدعة نسطور -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-red-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center heresy-icon text-white"></div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-red-600 dark:border-red-500">
+                            <span class="heresy-icon absolute -left-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-red-700 dark:text-red-400 mb-3">بدعة نسطور</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>السيدة العذراء "والدة الإنسان" (أنثروبوطوكوس) وليست "والدة الإله".</li>
+                                <li>قال: "الله روح ولا يمكن أن تلده امرأة، والمخلوق لا يلد الخالق".</li>
+                                <li>فصل الطبيعتين: المسيح "اثنان" و "ابنان" (ابن الله وابن مريم).</li>
+                                <li>"تارة ابن الله حين يصنع المعجزات وهو ابن مريم عندما أكل أو صلب أو مات".</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. رد البابا كيرلس -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-green-600 dark:border-green-500">
+                            <h3 class="text-2xl font-bold text-green-700 dark:text-green-400 mb-3">رد البابا كيرلس</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>اتحاد اللاهوت بالناسوت كاتحاد "الحديد والنار" (بلا اختلاط أو امتزاج أو تغيير).</li>
+                                <li>مادام المسيح هو الإله المتجسد، فأمه هي "والدة الإله" (ثيؤطوكوس).</li>
+                                <li>وضع مقدمة قانون الإيمان: "نعظمك يا أم النور الحقيقي".</li>
+                                <li>كتب 12 حُرماً لتحديد الإيمان (منها: "من لم يعترف أن عمانوئيل هو إله حقيقي... فليكن محروماً").</li>
+                                <li>زاد نسطور عناده وكسب أساقفة (مثل إبياس أسقف الرها) وكتب 12 حرماً مضاداً.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 4. مجمع أفسس الأول -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-green-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center council-icon text-white"></div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-green-600 dark:border-green-500">
+                            <span class="council-icon absolute -left-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-green-700 dark:text-green-400 mb-3">مجمع أفسس المسكوني الثالث (431 م)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>طُلب من الإمبراطور ثيئودوسيوس الصغير.</li>
+                                <li>انعقد في 13 بؤونة 431 م بحضور 200 أسقف.</li>
+                                <li>البابا كيرلس رأس المجمع ومثّل أيضاً كنيسة روما وإفريقيا.</li>
+                                <li>رافقه: الأنبا شنودة رئيس المتوحدين، الأنبا بقطر، والشماس ديسقوروس.</li>
+                                <li>رفض نسطور الحضور.</li>
+                                <li>القرار: إدانة النسطورية ونفي نسطور إلى أخميم (بمصر).</li>
+                                <li>(نسطور والقائد كانديديانوس حاولوا تزوير القرارات للإمبراطور).</li>
+                                <li>هرب النساطرة إلى فارس والهند والصين (الكنيسة الآشورية)، ويقدسون نسطور وثيئودور ويلعنون كيرلس وديسقوروس.</li>
+                                <li>تنيح البابا كيرلس في 10 يوليو 444 م.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- === القسم الثاني: عصر البابا ديسقوروس === -->
+            <div class="mb-16 relative">
+                <!-- الخط الملون للقسم -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-1.5 bg-blue-600 h-full rounded-full hidden md:block z-10" style="top: -2rem;"></div>
+
+                <h2 class="text-3xl font-bold text-center mb-8 text-blue-700 dark:text-blue-400">🛡️ عصر البابا ديسقوروس</h2>
+
+                <!-- 5. البابا ديسقوروس (البابا 25) -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-blue-600 dark:border-blue-500">
+                            <span class="pope-icon absolute -right-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-blue-700 dark:text-blue-400 mb-3">البابا ديسقوروس (444 م)</h3>
+                            <p class="font-semibold mb-2">البابا الـ 25:</p>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>كان شماساً ورافق البابا كيرلس في مجمع أفسس.</li>
+                                <li>واجه عداوة البابا لاون (بابا روما) الذي كان متأثراً بالفكر النسطوري.</li>
+                                <li>رفض سعي لاون لـ "رئاسة روما على الكنائس" و "عصمة بابا روما".</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-blue-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center pope-icon text-white"></div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 6. بدعة أوطاخي -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-red-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center heresy-icon text-white"></div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-red-600 dark:border-red-500">
+                            <span class="heresy-icon absolute -left-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-red-700 dark:text-red-400 mb-3">هرطقة أوطاخي (المونوفيزية)</h3>
+                            <p class="mb-2 text-sm">رئيس دير أيوب بالقسطنطينية. سقط في الهرطقة أثناء دفاعه المتعصب عن عقيدة الطبيعة الواحدة.</p>
+                            <p class="mb-4 text-sm">"الناسوت (الطبيعة البشرية) ذاب في اللاهوت مثلما تذوب نقطة الخل في المحيط". وأن المسيح لم يتخذ جسداً مماثلاً لجسدنا.</p>
+                            <p class="font-semibold text-sm">مجمع القسطنطينية المكاني:</p>
+                            <p class="text-sm">عقده فلابيانوس (أسقف القسطنطينية) وحرم أوطاخي. أقر المجمع بـ"طبيعتين ومشيئتين" (تجديد للنسطورية حسب الملف).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. مجمع أفسس الثاني -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-blue-600 dark:border-blue-500">
+                            <span class="council-icon absolute -right-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-blue-700 dark:text-blue-400 mb-3">مجمع أفسس الثاني (449 م)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>عُقد بأمر الإمبراطور ثيئودوسيوس الصغير وبرئاسة البابا ديسقوروس.</li>
+                                <li>الهدف: إعادة النظر في قضية أوطاخي.</li>
+                                <li>أرسل أوطاخي رسالة يعلن إيمانه بمجامع نيقية والقسطنطينية وأفسس.</li>
+                                <li>القرار: تبرئة أوطاخي وحرم فلابيانوس.</li>
+                                <li>**موقف روما:** رفض البابا لاون المجمع ووصفه بـ "مجمع اللصوص" لعدم قراءة "طومس لاون" (رسالته العقائدية).</li>
+                                <li>قام لاون بمنح الحل الكنسي لثيئودوريت أسقف قورش (النسطوري).</li>
+                                <li>لم يحرم البابا ديسقوروس طومس لاون إلا بعد أن قام لاون بحل الأساقفة النساطرة.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-blue-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center council-icon text-white"></div>
+                    <div class="md:w-1/2"></div>
+                </div>
+                
+                <!-- 8. موت الإمبراطور -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-gray-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-xl text-white">👑</div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-gray-600 dark:border-gray-500">
+                            <h3 class="text-2xl font-bold text-gray-700 dark:text-gray-400 mb-3">موت الإمبراطور (450 م)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>مات ثيئودوسيوس الصغير.</li>
+                                <li>تولت أخته بولكاريا السلطة (وكسرت نذر بتوليتها).</li>
+                                <li>اشترطت روما لكي تعترف بها كإمبراطورة أن ترضي البابا لاون وتعقد مجمعاً لمحاكمة ديسقوروس.</li>
+                                <li>كانت بولكاريا تغار من نفوذ البابا ديسقوروس، فتعاونت مع لاون ضده.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- === القسم الثالث: مجمع خلقيدونية (الانقسام) === -->
+            <div class="mb-16 relative">
+                <!-- الخط الملون للقسم -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-1.5 bg-red-700 h-full rounded-full hidden md:block z-10" style="top: -2rem;"></div>
+
+                <h2 class="text-3xl font-bold text-center mb-8 text-red-800 dark:text-red-400">🔥 مجمع خلقيدونية (451 م) - الانقسام الكبير</h2>
+                
+                <!-- 9. مجمع خلقيدونية -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-red-700 dark:border-red-500">
+                            <span class="council-icon absolute -right-4 top-1/2 -translate-y-1/2 md:hidden"></span>
+                            <h3 class="text-2xl font-bold text-red-800 dark:text-red-400 mb-3">قرارات مجمع خلقيدونية (500 أسقف)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>إقرار رسائل القديس كيرلس (بما فيها الـ 12 حرماً) و "طومس لاون".</li>
+                                <li>حرم وإدانة أوطاخي (وافق الأساقفة المصريون على حرمه).</li>
+                                <li>إعادة ثيئودوريت أسقف قورش (النسطوري).</li>
+                                <li class="font-bold">عزل البابا ديسقوروس "لأسباب إدارية وقانونية" وليس عقائدية.</li>
+                                <li>رفض الأساقفة المصريون التوقيع على قرارات المجمع (عدا حرم أوطاخي).</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-red-700 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center council-icon text-white"></div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 10. أسباب عزل البابا ديسقوروس -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-red-700 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-xl text-white">❓</div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-red-700 dark:border-red-500">
+                            <h3 class="text-2xl font-bold text-red-800 dark:text-red-400 mb-3">الأسباب "الإدارية" لعزل البابا ديسقوروس</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>أنه حرم فلابيانوس ويوسابيوس.</li>
+                                <li>أنه لم يقرأ طومس لاون في مجمع أفسس الثاني.</li>
+                                <li>خطأه في إدارة مجمع أفسس الثاني.</li>
+                                <li>موقفه ضد البابا الروماني.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. اضطهاد البابا ديسقوروس -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-red-700 dark:border-red-500">
+                            <h3 class="text-2xl font-bold text-red-800 dark:text-red-400 mb-3">اضطهاد ونفي البابا ديسقوروس</h3>
+                            <p class="mb-2 text-sm">
+                                استدعاه الإمبراطور مركيان ليرهبه. قامت الإمبراطورة بولكاريا بصفع البابا فخلعت له ضرسان، ونتف رجال القصر شعر لحيته.
+                            </p>
+                            <blockquote class="border-r-4 border-gray-400 pr-4 italic text-gray-600 dark:text-gray-300 text-sm">
+                                "فأخذ القديس الضرسين وشعر اللحية وأرسلهم لأبنائه في مصر قائلاً: هذا ثمر جهادي."
+                            </blockquote>
+                            <p class="mt-2 text-sm">أمر الإمبراطور بنفيه إلى جزيرة غنغرا (بآسيا).</p>
+                            <p class="mt-1 text-sm">انتقل إلى فرح سيده (توفي) سنة 457 م.</p>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2"></div>
+                </div>
+            </div>
+
+            <!-- === القسم الرابع: نتائج خلقيدونية === -->
+            <div class="mb-16 relative">
+                <!-- الخط الملون للقسم -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-1.5 bg-purple-600 h-full rounded-full hidden md:block z-10" style="top: -2rem;"></div>
+
+                <h2 class="text-3xl font-bold text-center mb-8 text-purple-700 dark:text-purple-400">⚖️ نتائج مجمع خلقيدونية</h2>
+
+                <!-- 12. انقسام الكنيسة -->
+                <div class="relative mb-12">
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-purple-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">➗</div>
+                    <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-b-4 border-purple-600 dark:border-purple-500">
+                        <h3 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mb-4 text-center">انقسام الكنيسة</h3>
+                        <div class="flex flex-col md:flex-row justify-around text-sm">
+                            <!-- كنائس لا خلقيدونية -->
+                            <div class="w-full md:w-1/2 p-4">
+                                <h4 class="font-bold text-lg text-orange-600 dark:text-orange-400 border-b-2 border-orange-500 pb-2 mb-3">كنائس لا خلقيدونية (الأرثوذكسية المشرقية)</h4>
+                                <ul class="list-disc list-inside">
+                                    <li>الإسكندرية (القبطية)</li>
+                                    <li>السريانية (أنطاكية)</li>
+                                    <li>الهندية</li>
+                                    <li>الأرمنية</li>
+                                    <li>الإثيوبية</li>
+                                    <li>الإريترية</li>
+                                </ul>
+                            </div>
+                            <!-- كنائس خلقيدونية -->
+                            <div class="w-full md:w-1/2 p-4">
+                                <h4 class="font-bold text-lg text-blue-600 dark:text-blue-400 border-b-2 border-blue-500 pb-2 mb-3">كنائس خلقيدونية</h4>
+                                <ul class="list-disc list-inside">
+                                    <li>الكنائس البيزنطية (القسطنطينية، اورشليم، اليونان، روسيا، بلغاريا، قبرص)</li>
+                                    <li>كنيسة روما</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <hr class="my-4 dark:border-gray-600">
+                        <h4 class="font-bold text-lg text-purple-700 dark:text-purple-400 mb-3">نتائج أخرى للمجمع:</h4>
+                        <ul class="list-disc list-inside text-sm space-y-1">
+                            <li>بدء عصر اضطهاد خلقيدوني بيزنطي في مصر استمر 190 سنة.</li>
+                            <li>فرض "بطريرك ملكاني (دخيل)" من الدولة البيزنطية على مصر.</li>
+                            <li>أعطى المجمع بابا روما وضعاً أكبر، مما أدى لاحقاً لبدعة عصمة البابا.</li>
+                            <li>أدى للانشقاق الكبير (1054 م) بين روما والقسطنطينية (بسبب بدعة انبثاق الروح القدس من الآب والابن).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 13. تأسيس الكنائس -->
+                <div class="relative mb-12">
+                     <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-purple-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">🌍</div>
+                     <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-b-4 border-purple-600 dark:border-purple-500">
+                         <h3 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mb-4 text-center">تأسيس وانتشار الكنائس</h3>
+                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                             <div>
+                                 <h4 class="font-bold text-orange-600 dark:text-orange-400 mb-2">الكنائس اللاخلقيدونية:</h4>
+                                 <ul class="list-disc list-inside space-y-1">
+                                     <li>**إثيوبيا:** بدأت بمعمودية الخصي الحبشي (بشرها القديس متى). أسسها القديس فرومنتيوس (330 م). انفصلت عن مصر (1971 م).</li>
+                                     <li>**إريتريا:** انفصلت عن إثيوبيا (1993 م). أسس مجمعها البابا شنودة الثالث (1994 م).</li>
+                                     <li>**أنطاكية (السريانية):** أسسها القديس بطرس وبرنابا. أول بطريرك هو القديس إغناطيوس.</li>
+                                     <li>**الهندية:** بدأت بالكرازة على يد القديس توما (52 م).</li>
+                                     <li>**الأرمنية:** أسسها القديس بارثولماوس. هي أول دولة مسيحية في التاريخ.</li>
+                                 </ul>
+                             </div>
+                             <div>
+                                 <h4 class="font-bold text-blue-600 dark:text-blue-400 mb-2">الكنائس الخلقيدونية:</h4>
+                                 <ul class="list-disc list-inside space-y-1">
+                                     <li>**اليونانية:** مجموعة بطاركة (القسطنطينية، أورشليم، الإسكندرية - الدخيل).</li>
+                                     <li>**الروسية:** شفيعها القديس أندراوس. استقلت عن اليونانية (1448 م).</li>
+                                 </ul>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+
+                <!-- 14. عصر ما بعد خلقيدونية (تفاصيل) -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-purple-600 dark:border-purple-500">
+                            <h3 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mb-3">عصر ما بعد خلقيدونية</h3>
+                            <ul class="list-disc list-inside space-y-2 text-sm">
+                                <li>**البطريرك الملكاني الدخيل:** (نسبة للملك) غير وطني ومفروض من البيزنطيين.</li>
+                                <li>عين الإمبراطور مركيان "لروتيريوس" بطريركاً، فرفضه أساقفة مصر وتمسكوا بالبابا ديسقوروس وجددوا حرم لاون وطومسه. (استشهد القديس مقاريوس أسقف إدكو).</li>
+                                <li>**البابا تيموثاوس الثاني (26):** تلميذ البابا كيرلس وسكرتير البابا ديسقوروس. رفض خلقيدونية وطومس لاون.</li>
+                                <li>**انتصار الأورثوذكسية (مؤقتاً):** القائد "باسيليكوس" (أرثوذكسي) قام بانقلاب عسكري ضد الإمبراطور زينون. أعاد البابا تيموثاوس من المنفى، ووافق على نقل جسد البابا ديسقوروس للإسكندرية، وعزل البطريرك الدخيل.</li>
+                                <li>**مجمع أفسس (475 م):** عقد بأمر باسيليكوس (500 أسقف). حرم أوطاخي ونسطور ورفض مجمع خلقيدونية وتمسك بالمجامع الثلاثة الأولى.</li>
+                                <li>**البابا بطرس الثالث (27):** استعاد زينون عرشه وألغى قرارات مجمع 475. البابا بطرس (تلميذ ديسقوروس) حرم خلقيدونية، فاختفى في بيوت الأقباط 5 سنين هرباً من النفي.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-purple-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">🏛️</div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 15. الهنوتيكون والقديس ساويرس -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-purple-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">🕊️</div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-purple-600 dark:border-purple-500">
+                            <h3 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mb-3">مرسوم الاتحاد (الهنوتيكون)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>أصدره الإمبراطور زينون (482 م) كمحاولة للتوحيد.</li>
+                                <li>اعترف بالمجامع الثلاثة، حرم نسطور وأوطاخي، لكنه "لم يتعرض للموضوع الحساس" (طبيعة المسيح).</li>
+                                <li>سبب تقارب بين البابا بطرس والبطريرك أكاكيوس (القسطنطينية).</li>
+                                <li>بعض أساقفة مصر لم يقتنعوا به. روما رفضته وحرمت أكاكيوس.</li>
+                                <li>**الإمبراطور جوستين الأول (خلقيدوني):** ألغى الهنوتيكون، جدد الاضطهاد، ونفى البابا تيموثاوس الثالث.</li>
+                                <li>**القديس ساويرس الأنطاكي (512-538):** أكبر المدافعين عن العقيدة الأرثوذكسية (الطبيعة الواحدة). يُلقب بـ "حالافان" (المعلم).</li>
+                                <li>**الإمبراطور جوستنيان الأول (خلقيدوني):** (زوجته ثيؤدورا كانت أرثوذكسية). عقد مجمعاً لتأكيد خلقيدونية، ونفى البابا تيموثاوس وجرد القديس ساويرس من رتبته.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 16. القديس يعقوب البرادعي -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-purple-600 dark:border-purple-500">
+                             <h3 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mb-3">القديس يعقوب البرادعي</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>من آباء الكنيسة السريانية الكبار.</li>
+                                <li>رسمه البابا ثيئودوسيوس مطراناً على الشام بطلب من الإمبراطورة ثيؤدورا.</li>
+                                <li>مُنح سلطات واسعة للرسامات الكهنوتية للشعب الرافض لخلقيدونية.</li>
+                                <li>كان يتنقل متخفياً في "ثياب رثة (بردعة)" هرباً من الخلقيدونيين.</li>
+                                <li>رسم مائة أسقف متنقل للعمل الخفي.</li>
+                                <li>سُمي أصحاب الطبيعة الواحدة بـ "اليعاقبة" نسبة إليه.</li>
+                                <li>زار مصر عام 578 م وتنيح في أيام البابا دميان.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-purple-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">🏃</div>
+                    <div class="md:w-1/2"></div>
+                </div>
+            </div>
+
+            <!-- === القسم الخامس: انشقاقات لاحقة === -->
+            <div class="mb-16 relative">
+                <!-- الخط الملون للقسم -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-1.5 bg-gray-500 h-full rounded-full hidden md:block z-10" style="top: -2rem;"></div>
+
+                <h2 class="text-3xl font-bold text-center mb-8 text-gray-600 dark:text-gray-400">🌍 انشقاقات وبدع لاحقة</h2>
+
+                <!-- 17. الكاثوليكية -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-gray-500 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">↔️</div>
+                    <div class="md:w-1/2 md:pl-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-gray-500 dark:border-gray-400">
+                            <h3 class="text-2xl font-bold text-gray-700 dark:text-gray-300 mb-3">الانشقاق الكبير (1054 م) والكاثوليكية</h3>
+                            <p class="text-sm">انقسام الكنائس الخلقيدونية (روما والقسطنطينية). بدع كنيسة روما حسب الملف:</p>
+                            <ul class="list-disc list-inside space-y-1 mt-2 text-sm">
+                                <li>بدعة "انبثاق الروح القدس من الآب والابن" (Filioque).</li>
+                                <li>بدعة "عصمة بابا روما" (1302 م).</li>
+                                <li>صكوك الغفران (القرن 15) ومحاكم التفتيش.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 18. انشقاق البروتستانت -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-gray-500 dark:border-gray-400">
+                            <h3 class="text-2xl font-bold text-gray-700 dark:text-gray-300 mb-3">انشقاق البروتستانت (مارتن لوثر)</h3>
+                            <p class="text-sm">ثورة إصلاحية (95 حجة) ضد فساد الكنيسة الكاثوليكية. حسب الملف، قام لوثر بـ:</p>
+                            <ul class="list-disc list-inside space-y-1 mt-2 text-sm">
+                                <li>إنكار الرهبنة والكهنوت وجميع الأسرار عدا المعمودية والتناول.</li>
+                                <li>حذف رسالة يعقوب والأسفار القانونية الثانية.</li>
+                                <li>إنكار جميع تعاليم الكنيسة والمجامع.</li>
+                                <li>التعليم بـ "الإيمان فقط" للخلاص (عدم أهمية الأعمال).</li>
+                                <li>تعاطفت معه طبقات المجتمع الألماني وبعض الحكام.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-gray-500 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">📜</div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 19. انشقاق الإنجليكانية -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-gray-500 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">👑</div>
+                    <div class="md:w-1/2 md:pl-10">
+                         <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-gray-500 dark:border-gray-400">
+                            <h3 class="text-2xl font-bold text-gray-700 dark:text-gray-300 mb-3">انشقاق الإنجليكانية (1538 م)</h3>
+                            <ul class="list-disc list-inside space-y-1 text-sm">
+                                <li>بسبب رغبة ملك إنجلترا في تطليق زوجته والزواج بأخرى.</li>
+                                <li>أعلن الملك نفسه رأساً للكنيسة.</li>
+                                <li>أنكرت جميع تعاليم الكنيسة والمجامع.</li>
+                                <li>تجمع عقيدتها بين الكاثوليكية والبروتستانتية.</li>
+                                <li>يؤمنون بالكهنوت والمعمودية والتناول ويسمحون بكهنوت المرأة.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 20. بدع حديثة -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2 md:pr-10">
+                        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-l-4 border-gray-500 dark:border-gray-400">
+                            <h3 class="text-2xl font-bold text-gray-700 dark:text-gray-300 mb-3">بدع حديثة</h3>
+                            <p class="text-sm">أصبحت ثورة الإصلاح منبعاً للبدع مثل الأدفنتست، شهود يهوه، والمورمون.</p>
+                            <p class="font-semibold mt-2 text-sm">المورمون:</p>
+                            <p class="text-sm">يؤمنون بأن الله الآب كان رجلاً وقد تزوج وأنجب أطفالاً (منهم يسوع المسيح) ثم تحول إلى إله.</p>
+                        </div>
+                    </div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-red-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center heresy-icon text-white"></div>
+                    <div class="md:w-1/2"></div>
+                </div>
+
+                <!-- 21. خاتمة -->
+                <div class="relative mb-12 md:flex md:items-center">
+                    <div class="md:w-1/2"></div>
+                    <!-- الدائرة على الخط الزمني (للسطح المكتبي) -->
+                    <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 bg-green-600 rounded-full border-4 border-white dark:border-gray-800 z-20 items-center justify-center text-2xl text-white">💡</div>
+                    <div class="md:w-1/2 md:pl-10">
+                         <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl p-6 border-r-4 border-green-600 dark:border-green-500">
+                            <h3 class="text-2xl font-bold text-green-700 dark:text-green-400 mb-3">لماذا لم يحدث انشقاق في كنيسة الإسكندرية؟</h3>
+                            <p class="text-sm">"لأن آباءنا لم يدعوا لأنفسهم أحقية رئاسة الكنيسة في العالم كله، أو أنه ينبغي لكنائس العالم الخضوع لكرسي الإسكندرية."</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
+
